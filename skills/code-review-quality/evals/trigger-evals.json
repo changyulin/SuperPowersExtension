@@ -38,5 +38,37 @@
   {
     "query": "给这个模块写 README，说明 API 怎么调用。",
     "should_trigger": false
+  },
+  {
+    "query": "按 R-41 的验收项逐条核对订单导出实现，有没有漏做或做偏？",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我审一下 feature/invoice 相对 main 的分支变更。",
+    "should_trigger": true
+  },
+  {
+    "query": "这个 MR 的代码符合项目 CONTRIBUTING.md 里的要求吗？",
+    "should_trigger": true
+  },
+  {
+    "query": "review 从 v2.3.0 到当前提交的变化，重点看兼容性。",
+    "should_trigger": true
+  },
+  {
+    "query": "帮我把这份需求整理成验收条件，代码还没写。",
+    "should_trigger": false
+  },
+  {
+    "query": "解释一下 CONTRIBUTING.md 里为什么要求统一响应格式。",
+    "should_trigger": false
+  },
+  {
+    "query": "只列出 feature/invoice 和 main 有差异的文件名，不评审。",
+    "should_trigger": false
+  },
+  {
+    "query": "按验收条件实现导出功能，不需要审查。",
+    "should_trigger": false
   }
 ]
