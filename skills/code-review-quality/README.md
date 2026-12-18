@@ -9,7 +9,7 @@
 - `skills/code-review-quality/references/review-checklist.md`
   - 风险导向审查清单
 - `skills/code-review-quality/references/output-format.md`
-  - 推荐反馈模板与排序方式
+  - 大白话反馈模板与排序方式
 - `skills/code-review-quality/evals/evals.json`
   - 输出质量评测提示词与 expectations，用于验证审查结果是否高信号、可定位、可执行
 - `skills/code-review-quality/evals/trigger-evals.json`
